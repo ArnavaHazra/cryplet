@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "cryplet",
+  "version": "1.0.0",
+  "description": "cryplet! not wallet",
+  "icons" : {
+    "32": "icon32.png"
+  },
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}
