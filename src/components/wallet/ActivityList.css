@@ -1,0 +1,98 @@
+.activity-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface-1);
+    border-top: 1px solid var(--border);
+}
+
+.activity-header {
+    padding: 16px 20px 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.activity-items {
+    flex: 1;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.activity-item:hover {
+    background: var(--surface-2);
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--surface-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.activity-icon.receive {
+    color: #10b981;
+}
+
+.activity-icon.send {
+    color: #f59e0b;
+}
+
+.activity-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.activity-type {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.activity-address {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.activity-right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.activity-amount {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.activity-amount.receive {
+    color: #10b981;
+}
+
+.activity-amount.send {
+    color: var(--text-primary);
+}
+
+.activity-time {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.activity-empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+}

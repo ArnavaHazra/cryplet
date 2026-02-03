@@ -1,0 +1,46 @@
+.unlock {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 40px 24px;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--surface-1) 100%);
+}
+
+.unlock-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.unlock-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, var(--primary) 0%, #a855f7 50%, #ec4899 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 32px;
+    box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4);
+}
+
+.unlock h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.unlock p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin: 0 0 32px;
+}
+
+.unlock-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

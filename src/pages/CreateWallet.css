@@ -1,0 +1,144 @@
+.create-wallet {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 16px 24px 24px;
+}
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 8px 0;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.back-btn:hover {
+    color: var(--text-primary);
+}
+
+.create-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.create-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--primary) 0%, #a855f7 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.create-content h1 {
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+
+.create-content p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin: 0 0 24px;
+    max-width: 300px;
+}
+
+.warning-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px;
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: 12px;
+    color: #f59e0b;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.phrase-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.phrase-word {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: var(--surface-2);
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.word-num {
+    color: var(--text-muted);
+    font-size: 11px;
+    min-width: 16px;
+}
+
+.word-text {
+    font-weight: 500;
+}
+
+.copy-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.copy-btn:hover {
+    background: var(--surface-3);
+    color: var(--text-primary);
+}
+
+.confirm-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: var(--surface-2);
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.confirm-check input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.confirm-check span {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.create-footer {
+    margin-top: auto;
+    padding-top: 24px;
+}
